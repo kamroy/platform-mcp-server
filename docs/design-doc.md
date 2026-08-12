@@ -59,7 +59,7 @@ l'utilisateur humain : `kubectl` configuré localement, et Prometheus
 accessible via port-forward. Pas de credentials séparés à gérer pour la
 v1 — le serveur MCP hérite du contexte `kubectl` déjà en place.
 
-## 6. Ce que ça démontre (angle recrutement)
+## 6. Ce que ça démontre
 
 - Compréhension du protocole MCP et de son cas d'usage réel, pas juste un
   buzzword ajouté au CV
