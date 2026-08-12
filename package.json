@@ -1,0 +1,14 @@
+{
+  "name": "platform-mcp-server",
+  "version": "1.0.0",
+  "description": "Serveur MCP read-only exposant l'etat de multi-tenant-platform et golden-path-portal",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.0",
+    "zod": "^3.23.8"
+  }
+}
